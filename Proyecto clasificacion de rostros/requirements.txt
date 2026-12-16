@@ -1,0 +1,6 @@
+tensorflow-cpu
+scikit-learn
+matplotlib
+opencv-python-headless<5  
+ipykernel
+yt-dlp
