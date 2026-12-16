@@ -1,0 +1,2 @@
+tensorflow-cpu>=2.22
+scikit-learn>=1.9
